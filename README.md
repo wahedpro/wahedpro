@@ -1,9 +1,104 @@
 
 <!-- ==================== BANNER ==================== -->
 
-<p align="center">
+<!-- <p align="center">
   <img src="./banner.svg" width="100%" alt="Wahedul Islam - Full Stack Web Developer" />
-</p>
+</p> -->
+
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320">
+
+  <defs>
+    <pattern id="dots" width="18" height="23" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#d5d5d5"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1000" height="320" rx="12" fill="#FAFAFA"/>
+
+  <!-- Decorative Pattern -->
+  <rect x="740" y="15" width="250" height="290" fill="url(#dots)" opacity="0.6"/>
+
+  <!-- Accent -->
+  <rect x="50" y="39" width="9" height="9" rx="2" fill="#C5F83D"/>
+
+  <!-- Tagline -->
+  <text x="70" y="48"
+    font-family="Arial, sans-serif"
+    font-size="13"
+    letter-spacing="3"
+    fill="#333333">
+    BUILDING END-TO-END WEB SOLUTIONS
+  </text>
+
+  <!-- Name -->
+  <text x="48" y="101"
+    font-family="Arial, sans-serif"
+    font-size="32"
+    font-weight="600"
+    fill="#171717">
+    Wahedul Islam
+  </text>
+
+  <!-- Highlight -->
+  <rect x="249" y="120" width="365" height="58" rx="7" fill="#C5F83D"/>
+
+  <!-- Main Title -->
+  <text x="48" y="161"
+    font-family="Arial, sans-serif"
+    font-size="44"
+    font-weight="700"
+    font-style="italic"
+    fill="#171717">
+    Full Stack Web Developer
+  </text>
+
+  <!-- Description -->
+  <text x="51" y="210"
+    font-family="Arial, sans-serif"
+    font-size="22"
+    fill="#444444">
+    Building Scalable, Secure &amp; User-Friendly
+  </text>
+
+  <text x="51" y="238"
+    font-family="Arial, sans-serif"
+    font-size="22"
+    fill="#444444">
+    Web Applications
+  </text>
+
+  <!-- Expertise Tags -->
+  <g font-family="Arial, sans-serif" font-size="14" text-anchor="middle">
+
+    <rect x="50" y="263" width="140" height="31" rx="15.5" fill="none" stroke="#777777"/>
+    <text x="120" y="283" fill="#171717">Frontend</text>
+
+    <rect x="201" y="263" width="140" height="31" rx="15.5" fill="none" stroke="#777777"/>
+    <text x="271" y="283" fill="#171717">Backend</text>
+
+    <rect x="352" y="263" width="140" height="31" rx="15.5" fill="none" stroke="#777777"/>
+    <text x="422" y="283" fill="#171717">Database</text>
+
+    <rect x="503" y="263" width="140" height="31" rx="15.5" fill="none" stroke="#777777"/>
+    <text x="573" y="283" fill="#171717">Deployment</text>
+
+  </g>
+
+  <!-- Code Symbol -->
+  <text x="818" y="184"
+    font-family="monospace"
+    font-size="85"
+    font-weight="bold"
+    fill="#171717">
+    &lt;/&gt;
+  </text>
+
+  <rect x="826" y="205" width="106" height="7" rx="3" fill="#C5F83D"/>
+
+</svg>
+
 
 <!-- ==================== SOCIAL LINKS ==================== -->
 
