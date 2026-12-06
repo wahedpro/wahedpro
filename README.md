@@ -63,18 +63,6 @@ I focus on developing end-to-end web solutions with modern technologies, clean a
 
 <!-- ==================== EXPERTISE ==================== -->
 
-## What I Do
-
-| Area | Focus |
-|---|---|
-| Frontend Development | Responsive and interactive user interfaces |
-| Backend Development | REST APIs and server-side applications |
-| Database Management | Structured and efficient data management |
-| Full Stack Development | End-to-end web solutions |
-| Deployment | Web application hosting and deployment |
-
-<!-- ==================== GITHUB STATS ==================== -->
-
 ## GitHub Overview
 
 <p align="center">
@@ -86,30 +74,4 @@ I focus on developing end-to-end web solutions with modern technologies, clean a
   <img width="100%" src="https://streak-stats.demolab.com?user=wahedpro&hide_border=true&background=171717&ring=C5F83D&fire=C5F83D&currStreakLabel=C5F83D&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=FFFFFF&dates=999999" />
 </p>
 
-<!-- ==================== ACTIVITY GRAPH ==================== -->
 
-## Contribution Activity
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=wahedpro&bg_color=171717&color=C5F83D&line=C5F83D&point=FFFFFF&area=true&area_color=C5F83D&hide_border=true" />
-</p>
-
-<!-- ==================== CONTACT ==================== -->
-
-## Let's Connect
-
-Interested in collaborating or discussing a project?
-
-- **Portfolio:** [wahedulislam.netlify.app](https://wahedulislam.netlify.app)
-- **LinkedIn:** [Wahedul Islam](https://www.linkedin.com/in/wahidpro/)
-- **Email:** [wahedulislam.pro@gmail.com](mailto:wahedulislam.pro@gmail.com)
-
----
-
-<p align="center">
-  <b>Building end-to-end web solutions.</b>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=wahedpro&label=Profile%20Views&color=84a920&style=flat-square" />
-</p>
